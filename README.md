@@ -23,12 +23,12 @@ I also performed additional feature engineering on top of the provided features 
 
 My workflow to solve this competition:
 
-###Data Preprocessing
+### Data Preprocessing
   1. Handle missing values and outliers.
   2. Normalize/transform features if needed.
-  3.Aggregate satellite and climate data over relevant periods.
+  3. Aggregate satellite and climate data over relevant periods.
 
-###Exploratory Data Analysis (EDA)
+### Exploratory Data Analysis (EDA)
 1. Visualize target distribution and relationships with key features.
 
 2. Study regional/temporal variations in yield.
@@ -42,7 +42,7 @@ My workflow to solve this competition:
 6. Encode categorical variables (e.g., soil types or regions).
 
 
-###Model Selection & Training
+### Model Selection & Training
 
 1. Benchmark models: Linear Regression, Random Forest, Gradient Boosting (LightGBM/XGBoost/CatBoost).
 
@@ -50,11 +50,11 @@ My workflow to solve this competition:
 
 3. Hyperparameter tuning using Grid/Random/Bayesian search.
 
-###Ensembling / Stacking
+### Ensembling / Stacking
 
 1. Combine predictions from multiple models to improve performance and stability.
 
-###Prediction & Submission
+### Prediction & Submission
 
 1. Generate predictions on test.csv.
 
