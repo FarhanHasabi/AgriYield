@@ -13,8 +13,7 @@ The competition provides:
 | train.csv | training data with yield values and features (soil, weather, satellite metrics).|
 | test.csv |test data to predict yields.|
 | sample_submission.csv | format for submission to Kaggle.|
-
-Additional descriptions of columns/features are available in the competition page.
+| data_description.d | Additional descriptions of columns/features are available in the competition page.|
 
 I also performed additional feature engineering on top of the provided features (see Methodology below).|\
 
