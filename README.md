@@ -8,12 +8,13 @@ Accurate yield forecasts can assist farmers, policymakers, and planners in makin
 ## Dataset
 
 The competition provides:
+| Data | Description |
+| ---- | ----------- |
+| -train.csv- | training data with yield values and features (soil, weather, satellite metrics).|
 
-|-train.csv-| training data with yield values and features (soil, weather, satellite metrics).|
+| -test.csv- |test data to predict yields.|
 
-|test.csv- |test data to predict yields.|
-
-|-sample_submission.csv-| format for submission to Kaggle.|
+| -sample_submission.csv- | format for submission to Kaggle.|
 
 Additional descriptions of columns/features are available in the competition page.
 
