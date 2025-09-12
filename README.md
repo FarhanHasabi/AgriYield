@@ -1,6 +1,6 @@
 # Project Description
 
-This repository contains my solution for the AgriYield 2025 Kaggle Competition
+This repository contains my solution for the AgriYield 2025 Kaggle Competition, which bring me into 11th position
 .
 The goal is to predict maize yield based on soil characteristics, climate/weather data, and satellite imagery features.
 Accurate yield forecasts can assist farmers, policymakers, and planners in making better decisions about resource allocation, crop selection, and risk mitigation.
